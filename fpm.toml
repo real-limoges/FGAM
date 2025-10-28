@@ -1,0 +1,22 @@
+name = "FGAM"
+version = "0.1.0"
+license = "license"
+author = "Real Limoges"
+maintainer = "b.real.limoges@gmail.com"
+copyright = "Copyright 2025, Real Limoges"
+
+[build]
+auto-executables = true
+auto-tests = true
+auto-examples = true
+module-naming = false
+link = ["lapack", "blas"]
+
+[install]
+library = false
+test = false
+
+[fortran]
+implicit-typing = false
+implicit-external = false
+source-form = "free"
